@@ -1,0 +1,8 @@
+# the score is synthesised at render time by astral/audio.py
+score.wav
+# scratch previews and stills
+previews/
+still-*.png
+*.mp4.tmp
+__pycache__/
+*.pyc
