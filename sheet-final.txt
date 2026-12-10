@@ -1,9 +1,0 @@
-sheet 1004x886
-still 0: mean=0.136 std=0.259 p95=0.909 colour=0.181 edge=0.0164 focus=(0.55,0.37) bands=0.14/0.21/0.06 vs-prev=0.000
-still 1: mean=0.118 std=0.184 p95=0.565 colour=0.191 edge=0.0244 focus=(0.55,0.59) bands=0.05/0.14/0.16 vs-prev=0.214
-still 2: mean=0.143 std=0.264 p95=0.890 colour=0.180 edge=0.0139 focus=(0.44,0.36) bands=0.23/0.16/0.05 vs-prev=0.206
-still 3: mean=0.118 std=0.155 p95=0.412 colour=0.252 edge=0.0325 focus=(0.56,0.50) bands=0.13/0.15/0.07 vs-prev=0.177
-still 4: mean=0.103 std=0.158 p95=0.454 colour=0.218 edge=0.0173 focus=(0.64,0.45) bands=0.11/0.12/0.08 vs-prev=0.172
-still 5: mean=0.111 std=0.174 p95=0.552 colour=0.191 edge=0.0175 focus=(0.18,0.44) bands=0.10/0.13/0.11 vs-prev=0.183
-still 6: mean=0.122 std=0.186 p95=0.526 colour=0.186 edge=0.0173 focus=(0.59,0.40) bands=0.17/0.17/0.02 vs-prev=0.175
-still 7: mean=0.169 std=0.195 p95=0.588 colour=0.215 edge=0.0242 focus=(0.37,0.21) bands=0.27/0.17/0.07 vs-prev=0.217

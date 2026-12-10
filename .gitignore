@@ -6,3 +6,11 @@ still-*.png
 *.mp4.tmp
 __pycache__/
 *.pyc
+
+# scratch logs and previews
+*.log
+sheet-preview.jpg
+avatar.png
+transcripts.tar.gz
+check-report.json
+check-report.err
