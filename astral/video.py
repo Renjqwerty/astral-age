@@ -21,7 +21,7 @@ from PIL import Image
 
 from . import audio
 from .shots import Shot, make_shots
-from .util import FPS, H, W
+from .util import FPS, H, W, grade
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -38,7 +38,7 @@ def render_frames(limit: int | None = None):
         for shot in shots:
             if shot.covers(t):
                 frame = shot.draw(frame, t)
-        yield i, np.clip(frame, 0.0, 1.0)
+        yield i, grade(np.clip(frame, 0.0, 1.0), seed=i)
 
 
 def build_video(out_path: str, limit: int | None = None, with_audio: bool = True):

@@ -16,24 +16,32 @@ soundtrack, 60 seconds. `keyframes.jpg` is its sheet of 8 stills, made with the
 bounty's own ffmpeg commands. `main.py` is the entrypoint make.fun runs: it
 copies the sheet to `/output/entry.png`.
 
-## The five sets
+## The eight sets
 
 | time | set | what happens |
 | ---- | --- | ------------ |
-| 0-8 s | Starwell | the hooded traveller turns up out of a star-well, the title rising |
-| 8-20 s | Nebula Gate | the traveller walks toward a rotating ring of glyphs |
-| 20-33 s | Crystal Spire | a floating crystal answers the staff with light and sparks |
-| 33-45 s | Sigil Flight | the traveller rides the light through a turning sigil wheel |
-| 45-60 s | Return | the traveller turns back to camera, the sigil closing the loop |
+| 0-7.5 s | Starwell | the hooded traveller turns up out of a star-well, the title rising |
+| 7.5-15 s | Nebula Gate | the traveller walks toward a turning ring of glyphs |
+| 15-22.5 s | Crystal Spire | a floating crystal answers the staff with light and sparks |
+| 22.5-30 s | Sigil Flight | the traveller rides the light through a turning sigil wheel |
+| 30-37.5 s | Return | the traveller turns back to camera under a closing halo |
+| 37.5-45 s | Oracle Mask | a great face of light wakes behind the traveller |
+| 45-52.5 s | The Traveller | a close portrait, the eyes lighting up |
+| 52.5-60 s | Star Sigil | the closing sigil and title, then to black |
+
+The sheet samples one still from the middle of each set, so every tile of it
+is a different scene.
 
 ## How it is made
 
 Everything is drawn in code with numpy and Pillow: nebula backs from
 domain-warped fractal noise, chrome and crystal forms, glowing sigils, the
-hooded figure as a layered silhouette with rim light and star eyes. The score
-in `astral/audio.py` is synthesised from oscillators - a pad bed, a bell
-arpeggio, a sub pulse and shimmer chimes. ffmpeg only encodes the frames and
-muxes the score; it is not used to make any image or sound.
+hooded figure as a layered silhouette with rim light and star eyes, and a
+final grade (bloom, saturation, an S-curve, a lift and a fine grain) done in
+numpy on each frame. The score in `astral/audio.py` is synthesised from
+oscillators - a pad bed, a bell arpeggio, a sub pulse and shimmer chimes.
+ffmpeg only encodes the frames and muxes the score; it is not used to make any
+image or sound.
 
 ## Run it
 

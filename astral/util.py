@@ -150,3 +150,33 @@ def segment(t: float, start: float, end: float) -> float:
 def draw_text(draw: ImageDraw.ImageDraw, xy, text, fnt, fill, anchor="mm", spacing=None):
     draw.multiline_text(xy, text, font=fnt, fill=fill, anchor=anchor, align="center",
                         spacing=spacing or 6)
+
+
+def grade(frame: np.ndarray, saturation: float = 1.22, contrast: float = 1.12,
+          lift: float = 0.012, bloom: float = 0.16, grain: float = 0.006,
+          seed: int = 0) -> np.ndarray:
+    """The final look: bloom, saturation, an S-curve, a lift and a fine grain.
+
+    Everything is done here in numpy, so the picture is the program's own.
+    """
+    h, w = frame.shape[:2]
+    # bloom: blur the bright parts at a quarter size and add them back
+    lum = frame @ np.array([0.299, 0.587, 0.114], dtype=np.float32)
+    bright = frame * np.clip((lum - 0.55) / 0.45, 0, 1)[..., None]
+    small = Image.fromarray((np.clip(bright, 0, 1) * 255).astype(np.uint8), "RGB")
+    small = small.resize((w // 4, h // 4), Image.BILINEAR).filter(ImageFilter.GaussianBlur(6))
+    bloom_a = np.asarray(small.resize((w, h), Image.BILINEAR), dtype=np.float32) / 255.0
+    out = frame + bloom_a * bloom
+    # saturation about the luminance
+    lum = out @ np.array([0.299, 0.587, 0.114], dtype=np.float32)
+    out = lum[..., None] + (out - lum[..., None]) * saturation
+    # contrast: an S-curve on 0..1
+    out = np.clip(out, 0, 1)
+    out = out * out * (3 - 2 * out) * contrast + out * (1 - contrast)
+    # a lift so the shadows keep some colour, then clamp
+    out = out + lift
+    if grain:
+        rng = np.random.default_rng(seed)
+        n = rng.normal(0, grain, (h, w, 1)).astype(np.float32)
+        out = out + n
+    return np.clip(out, 0, 1).astype(np.float32)

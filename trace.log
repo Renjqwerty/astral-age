@@ -1,0 +1,333 @@
+00:22:11.916384 exec-cmd.c:266          trace: resolved executable dir: C:/Program Files/Git/ucrt64/bin
+00:22:11.936695 git.c:506               trace: built-in: git ls-remote origin
+00:22:11.937709 run-command.c:673       trace: run_command: GIT_DIR=.git git remote-https origin https://github.com/Renjqwerty/astral-age.git
+00:22:11.937709 run-command.c:945       trace: start_command: git remote-https origin https://github.com/Renjqwerty/astral-age.git
+00:22:11.960234 exec-cmd.c:266          trace: resolved executable dir: C:/Program Files/Git/ucrt64/libexec/git-core
+00:22:11.962235 git.c:816               trace: exec: git-remote-https origin https://github.com/Renjqwerty/astral-age.git
+00:22:11.962235 run-command.c:673       trace: run_command: git-remote-https origin https://github.com/Renjqwerty/astral-age.git
+00:22:11.962235 run-command.c:945       trace: start_command: git-remote-https origin https://github.com/Renjqwerty/astral-age.git
+00:22:11.986136 exec-cmd.c:266          trace: resolved executable dir: C:/Program Files/Git/ucrt64/libexec/git-core
+00:22:12.001630 http.c:1033             == Info: !!! WARNING !!!
+00:22:12.001630 http.c:1033             == Info: This is a debug build of libcurl, do not use in production.
+00:22:12.002634 http.c:1033             == Info: Could not find host github.com in the .netrc file; using defaults
+00:22:12.008161 http.c:1033             == Info: Host github.com:443 was resolved.
+00:22:12.008161 http.c:1033             == Info: IPv6: (none)
+00:22:12.008161 http.c:1033             == Info: IPv4: 57.155.223.240
+00:22:12.008161 http.c:1033             == Info:   Trying 57.155.223.240:443...
+00:22:12.060385 http.c:1033             == Info: ALPN: curl offers h2,http/1.1
+00:22:12.061382 http.c:1006             => Send SSL data, 0000000005 bytes (0x00000005)
+00:22:12.061382 http.c:1021             => Send SSL data: .....
+00:22:12.061382 http.c:1033             == Info: TLSv1.3 (OUT), TLS handshake, Client hello (1):
+00:22:12.061382 http.c:1006             => Send SSL data, 0000001563 bytes (0x0000061b)
+00:22:12.061382 http.c:1021             => Send SSL data: ..........o)......0a{.q...K..D........ ILI.n.......C...!h~..
+00:22:12.061382 http.c:1021             => Send SSL data: .+{I}..Dh._.<.......,.0.........+./...$.(.k.#.'.g.....9.....
+00:22:12.061382 http.c:1021             => Send SSL data: 3.....=.<.5./..................github.com...................
+00:22:12.061382 http.c:1021             => Send SSL data: ..................h2.http/1.1.........1.....6.4.............
+00:22:12.061382 http.c:1021             => Send SSL data: ........................................+........-.....3....
+00:22:12.061382 http.c:1021             => Send SSL data: .....(...x.d...i.%.:.J$*....cE..\.<.... .pMT..1dA....:.39G..
+00:22:12.061382 http.c:1021             => Send SSL data: ...%.2P.....M.`......{.w`.(hwH'8'v.....2.#`+.;#29.E.5._.zL..
+00:22:12.061382 http.c:1021             => Send SSL data: R..[p...Fb...mS>.".J[....Wy...V"...@9.S..D.y..c.....La.f.V.v
+00:22:12.061382 http.c:1021             => Send SSL data: ..U...,.*J.S-F\..kh.:....RX.Q.B......&c..E  ...$.I!V.S.@..'
+00:22:12.061382 http.c:1021             => Send SSL data: F..Hcz...[..3.....R..q......I.q{...i.s...>...n..l m........
+00:22:12.061382 http.c:1021             => Send SSL data: I.*....|.....}w...q~.gy7).0.4P.t..}...1..$.....{#.i........
+00:22:12.061382 http.c:1021             => Send SSL data: ....K..%..f<..\3.g.?*-..Ostr.A.F.......E.WK."[(....0.P-/..Z.
+00:22:12.061382 http.c:1021             => Send SSL data: ..`TF....N....cTS.R.......R...S.D}.X....l9...]....X..z|.l..
+00:22:12.061382 http.c:1021             => Send SSL data: !..X.A@..g......U.q...ni......F5.X}A.H*..f,..eg....R.....7s.
+00:22:12.061382 http.c:1021             => Send SSL data: *..A..6.R..s......).I.p1..gu.....fc..>..B.....N....c.W(.J^C$
+00:22:12.061382 http.c:1021             => Send SSL data: . ./.F.I.g.|..c`..H...5..).....9.`.....E.L-|..P..b3:.i....b.
+00:22:12.061382 http.c:1021             => Send SSL data: *h...#*6..'y........9+.Vj..T..X.....%..KtX>....*...^..t..&Dq
+00:22:12.061382 http.c:1021             => Send SSL data: q.r...E........\....G\....$|.....j..'....a5a0..p.fEYvw..l.c
+00:22:12.061382 http.c:1021             => Send SSL data: O..3.J...K5....D4..9N.....I!.a....t)..(.V0..-...n..f.m.*...
+00:22:12.061382 http.c:1021             => Send SSL data: .,..Upp.q...........c..<t.R@`d1iLr^..k.XML.....W..9".,..vw.9
+00:22:12.061382 http.c:1021             => Send SSL data: ...*.|V)Jy....U0"z+~*.p9~.#FL.bs..!wE.... #.......Q.,....\={
+00:22:12.061382 http.c:1021             => Send SSL data: ...ut.rahG...T..."|....V.M|k......:,....%c..:w...T>.....!..
+00:22:12.061382 http.c:1021             => Send SSL data: .....<...zG..@.......C@.X...P.\..........!_$.2..wH.>..1,wn8.
+00:22:12.061382 http.c:1021             => Send SSL data: q...I.gkV@L......._,:......A6.5..2.......a@....../.@....f.4.
+00:22:12.061382 http.c:1021             => Send SSL data: B.G."......DW.6.F.H.U._&.mV#`......ZJ..%.y.*.Sv.S?u....SDL..
+00:22:12.061382 http.c:1021             => Send SSL data: .Ft....?f..m....c.V!... (.,.E.....M..j...=... ..B..8........
+00:22:12.061382 http.c:1021             => Send SSL data: ...
+00:22:12.061382 http.c:1033             == Info: SSL Trust Anchors:
+00:22:12.069912 http.c:1033             == Info:   CAfile: C:/Program Files/Git/ucrt64/etc/ssl/certs/ca-bundle.crt
+00:22:12.109441 http.c:1006             <= Recv SSL data, 0000000005 bytes (0x00000005)
+00:22:12.109441 http.c:1021             <= Recv SSL data: ....z
+00:22:12.109441 http.c:1033             == Info: TLSv1.3 (IN), TLS handshake, Server hello (2):
+00:22:12.109441 http.c:1006             <= Recv SSL data, 0000000122 bytes (0x0000007a)
+00:22:12.109441 http.c:1021             <= Recv SSL data: ...v...#....[.Ro.L....G....`78........ ILI.n.......C...!h~..
+00:22:12.109441 http.c:1021             <= Recv SSL data: .+{I}..Dh._......+.....3.$... lw.+..d.7.!...0.....<+0C.-..e.
+00:22:12.109441 http.c:1021             <= Recv SSL data: [4
+00:22:12.110441 http.c:1006             <= Recv SSL data, 0000000005 bytes (0x00000005)
+00:22:12.110441 http.c:1021             <= Recv SSL data: .....
+00:22:12.110441 http.c:1033             == Info: TLSv1.3 (IN), TLS change cipher, Change cipher spec (1):
+00:22:12.110441 http.c:1006             <= Recv SSL data, 0000000001 bytes (0x00000001)
+00:22:12.110441 http.c:1021             <= Recv SSL data: .
+00:22:12.110441 http.c:1006             <= Recv SSL data, 0000000005 bytes (0x00000005)
+00:22:12.110441 http.c:1021             <= Recv SSL data: ....$
+00:22:12.110441 http.c:1006             <= Recv SSL data, 0000000001 bytes (0x00000001)
+00:22:12.110441 http.c:1021             <= Recv SSL data: .
+00:22:12.110441 http.c:1033             == Info: TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):
+00:22:12.110441 http.c:1006             <= Recv SSL data, 0000000019 bytes (0x00000013)
+00:22:12.110441 http.c:1021             <= Recv SSL data: .................h2
+00:22:12.110441 http.c:1006             <= Recv SSL data, 0000000005 bytes (0x00000005)
+00:22:12.110441 http.c:1021             <= Recv SSL data: .....
+00:22:12.110441 http.c:1006             <= Recv SSL data, 0000000001 bytes (0x00000001)
+00:22:12.110441 http.c:1021             <= Recv SSL data: .
+00:22:12.110441 http.c:1033             == Info: TLSv1.3 (IN), TLS handshake, Certificate (11):
+00:22:12.110441 http.c:1006             <= Recv SSL data, 0000002748 bytes (0x00000abc)
+00:22:12.110441 http.c:1021             <= Recv SSL data: ...........0...0..........>.`&....y......+0...*.H.=...0`1.0.
+00:22:12.110441 http.c:1021             <= Recv SSL data: ..U....GB1.0...U....Sectigo Limited1705..U....Sectigo Public
+00:22:12.110441 http.c:1021             <= Recv SSL data:  Server Authentication CA DV E360...261030000000Z..270127235
+00:22:12.110441 http.c:1021             <= Recv SSL data: 959Z0.1.0...U....github.com0Y0...*.H.=....*.H.=....B..7.w...
+00:22:12.110441 http.c:1021             <= Recv SSL data: .....-....h][.m..FB..6......]..N.....#.. .:............,+w..
+00:22:12.110441 http.c:1021             <= Recv SSL data: ..0..|0...U.#..0........o.-p...=.....&c0...U........*....]..
+00:22:12.110441 http.c:1021             <= Recv SSL data: 5...i#.><q0...U...........0...U.......0.0...U.%..0...+......
+00:22:12.110441 http.c:1021             <= Recv SSL data: .0I..U. .B0@04..+.....1....0%0#..+.........https://sectigo.c
+00:22:12.110441 http.c:1021             <= Recv SSL data: om/CPS0...g.....0....+........x0v0O..+.....0..Chttp://crt.se
+00:22:12.110441 http.c:1021             <= Recv SSL data: ctigo.com/SectigoPublicServerAuthenticationCADVE36.crt0#..+.
+00:22:12.110441 http.c:1021             <= Recv SSL data: ....0...http://ocsp.sectigo.com0%..U....0...github.com..www.
+00:22:12.110441 http.c:1021             <= Recv SSL data: github.com0.....+.....y............u.F.9g...F..o=...v.... .W
+00:22:12.110441 http.c:1021             <= Recv SSL data: .U......F....... .....F0D. ".m.N..d......j....Fvp..T.|....2.
+00:22:12.110441 http.c:1021             <= Recv SSL data:  V.....!.=..3..h....x..D..K...9.1......sN.n.G..@...Tf..c.CP
+00:22:12.110441 http.c:1021             <= Recv SSL data: qn..N..........&......2......H0F.!.......:.G..2..%<z..@%h>DP
+00:22:12.110441 http.c:1021             <= Recv SSL data: h.W...x.!..ur+U.E....Z....-0............}.0...*.H.=....G.0D.
+00:22:12.110441 http.c:1021             <= Recv SSL data:  "!U.E.^^.z...V.yz..V.M...U'(>.`. ...Zg...|..H.....{.).8+.(
+00:22:12.110441 http.c:1021             <= Recv SSL data: ..O........c0.._0..........6.Y....z..p.r..0...*.H.=...0_1.0
+00:22:12.110441 http.c:1021             <= Recv SSL data: ...U....GB1.0...U....Sectigo Limited1604..U...-Sectigo Publi
+00:22:12.110441 http.c:1021             <= Recv SSL data: c Server Authentication Root E460...210322000000Z..360321235
+00:22:12.110441 http.c:1021             <= Recv SSL data: 959Z0`1.0...U....GB1.0...U....Sectigo Limited1705..U....Sect
+00:22:12.110441 http.c:1021             <= Recv SSL data: igo Public Server Authentication CA DV E360Y0...*.H.=....*.H
+00:22:12.110441 http.c:1021             <= Recv SSL data: .=....B..h..l.'..c.9..%!.../...,..U.I..W.{.X_k....,...[t}..z
+00:22:12.110441 http.c:1021             <= Recv SSL data: &...k.v....`.....0..}0...U.#..0....".LY.K_&8.........a0...U.
+00:22:12.110441 http.c:1021             <= Recv SSL data: ..........o.-p...=.....&c0...U...........0...U.......0......
+00:22:12.110441 http.c:1021             <= Recv SSL data: .0...U.%..0...+.........+.......0...U. ..0.0...U. .0...g....
+00:22:12.110441 http.c:1021             <= Recv SSL data: .0T..U...M0K0I.G.E.Chttp://crl.sectigo.com/SectigoPublicServ
+00:22:12.110441 http.c:1021             <= Recv SSL data: erAuthenticationRootE46.crl0....+........x0v0O..+.....0..Cht
+00:22:12.110441 http.c:1021             <= Recv SSL data: tp://crt.sectigo.com/SectigoPublicServerAuthenticationRootE4
+00:22:12.110441 http.c:1021             <= Recv SSL data: 6.p7c0#..+.....0...http://ocsp.sectigo.com0...*.H.=....g.0d.
+00:22:12.110441 http.c:1021             <= Recv SSL data: 0[......%...Q..."J@.GQA.s........`.L..y..(Q..!....0=.\.18)..
+00:22:12.110441 http.c:1021             <= Recv SSL data: .XIv..t......(2,k.1Oq...i..O...A4..`6.U....J0..F0...........
+00:22:12.110441 http.c:1021             <= Recv SSL data: ...m...\.1A....0...*.H.=...0..1.0...U....US1.0...U....New Je
+00:22:12.110441 http.c:1021             <= Recv SSL data: rsey1.0...U....Jersey City1.0...U....The USERTRUST Network1.
+00:22:12.110441 http.c:1021             <= Recv SSL data: 0,..U...%USERTrust ECC Certification Authority0...2103220000
+00:22:12.110441 http.c:1021             <= Recv SSL data: 00Z..380118235959Z0_1.0...U....GB1.0...U....Sectigo Limited1
+00:22:12.110441 http.c:1021             <= Recv SSL data: 604..U...-Sectigo Public Server Authentication Root E460v0..
+00:22:12.110441 http.c:1021             <= Recv SSL data: .*.H.=....+...".b..v...n ...w..;..=_8..U.VO.H..-....y..a.y
+00:22:12.110441 http.c:1021             <= Recv SSL data: ..Z..7.45+w. .R.......m[.K.........h.....%R. C......C.... 0
+00:22:12.110441 http.c:1021             <= Recv SSL data: ...0...U.#..0...:........vtIv..5.cc.0...U.......".LY.K_&8...
+00:22:12.110441 http.c:1021             <= Recv SSL data: ......a0...U...........0...U.......0....0...U.%..0...+......
+00:22:12.110441 http.c:1021             <= Recv SSL data: ...+.......0...U. ..0.0...U. .0P..U...I0G0E.C.A.?http://crl.
+00:22:12.110441 http.c:1021             <= Recv SSL data: usertrust.com/USERTrustECCCertificationAuthority.crl05..+...
+00:22:12.110441 http.c:1021             <= Recv SSL data: .....)0'0%..+.....0...http://ocsp.usertrust.com0...*.H.=....
+00:22:12.110441 http.c:1021             <= Recv SSL data: i.0f.1... b..o_f...$...;....#nK.<.j.k..RY.(........%r.z.1...
+00:22:12.110441 http.c:1021             <= Recv SSL data: .....*.G..d.>.@.@......kl.O.w...i%..............
+00:22:12.111419 http.c:1006             <= Recv SSL data, 0000000005 bytes (0x00000005)
+00:22:12.111419 http.c:1021             <= Recv SSL data: ....`
+00:22:12.111419 http.c:1006             <= Recv SSL data, 0000000001 bytes (0x00000001)
+00:22:12.111419 http.c:1021             <= Recv SSL data: .
+00:22:12.111419 http.c:1033             == Info: TLSv1.3 (IN), TLS handshake, CERT verify (15):
+00:22:12.111419 http.c:1006             <= Recv SSL data, 0000000079 bytes (0x0000004f)
+00:22:12.111419 http.c:1021             <= Recv SSL data: ...K...G0E. <$...bKp.5.r...$.....c.5t.R..O..!....3/Q!^.J...
+00:22:12.111419 http.c:1021             <= Recv SSL data: ...+....^).6..x....
+00:22:12.111419 http.c:1006             <= Recv SSL data, 0000000005 bytes (0x00000005)
+00:22:12.111419 http.c:1021             <= Recv SSL data: ....5
+00:22:12.111419 http.c:1006             <= Recv SSL data, 0000000001 bytes (0x00000001)
+00:22:12.111419 http.c:1021             <= Recv SSL data: .
+00:22:12.111419 http.c:1033             == Info: TLSv1.3 (IN), TLS handshake, Finished (20):
+00:22:12.111419 http.c:1006             <= Recv SSL data, 0000000036 bytes (0x00000024)
+00:22:12.111419 http.c:1021             <= Recv SSL data: ... ..&...9...k..e.*.5.4J.....Z.P...
+00:22:12.111419 http.c:1006             => Send SSL data, 0000000005 bytes (0x00000005)
+00:22:12.111419 http.c:1021             => Send SSL data: .....
+00:22:12.111419 http.c:1033             == Info: TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):
+00:22:12.111419 http.c:1006             => Send SSL data, 0000000001 bytes (0x00000001)
+00:22:12.111419 http.c:1021             => Send SSL data: .
+00:22:12.112431 http.c:1006             => Send SSL data, 0000000005 bytes (0x00000005)
+00:22:12.112431 http.c:1021             => Send SSL data: ....5
+00:22:12.112431 http.c:1006             => Send SSL data, 0000000001 bytes (0x00000001)
+00:22:12.112431 http.c:1021             => Send SSL data: .
+00:22:12.112431 http.c:1033             == Info: TLSv1.3 (OUT), TLS handshake, Finished (20):
+00:22:12.112431 http.c:1006             => Send SSL data, 0000000036 bytes (0x00000024)
+00:22:12.112431 http.c:1021             => Send SSL data: ... ..+=_6...`..@...I..]h.$7.@....k.
+00:22:12.112431 http.c:1033             == Info: SSL connection using TLSv1.3 / TLS_AES_128_GCM_SHA256 / x25519 / id-ecPublicKey
+00:22:12.112431 http.c:1033             == Info: ALPN: server accepted h2
+00:22:12.112431 http.c:1033             == Info: Server certificate:
+00:22:12.112431 http.c:1033             == Info:   subject: CN=github.com
+00:22:12.112431 http.c:1033             == Info:   start date: Oct 30 00:00:00 2026 GMT
+00:22:12.112431 http.c:1033             == Info:   expire date: Jan 27 23:59:59 2027 GMT
+00:22:12.112431 http.c:1033             == Info:   issuer: C=GB; O=Sectigo Limited; CN=Sectigo Public Server Authentication CA DV E36
+00:22:12.112431 http.c:1033             == Info:   Certificate level 0: Public key type EC/prime256v1 (256/128 Bits/secBits), signed using ecdsa-with-SHA256
+00:22:12.112431 http.c:1033             == Info:   Certificate level 1: Public key type EC/prime256v1 (256/128 Bits/secBits), signed using ecdsa-with-SHA384
+00:22:12.112431 http.c:1033             == Info:   Certificate level 2: Public key type EC/secp384r1 (384/192 Bits/secBits), signed using ecdsa-with-SHA384
+00:22:12.112431 http.c:1033             == Info:   subjectAltName: "github.com" matches cert's "github.com"
+00:22:12.112431 http.c:1033             == Info: OpenSSL verify result: 0
+00:22:12.112431 http.c:1033             == Info: SSL certificate verified via OpenSSL.
+00:22:12.112431 http.c:1033             == Info: Established connection to github.com (57.155.223.240 port 443) from 192.168.1.5 port 51906 
+00:22:12.112431 http.c:1033             == Info: using HTTP/2
+00:22:12.113533 http.c:1033             == Info: sending last upload chunk of 225 bytes
+00:22:12.113533 http.c:1033             == Info: [HTTP/2] [1] OPENED stream for https://github.com/Renjqwerty/astral-age.git/info/refs?service=git-upload-pack
+00:22:12.113533 http.c:1033             == Info: [HTTP/2] [1] [:method: GET]
+00:22:12.113533 http.c:1033             == Info: [HTTP/2] [1] [:scheme: https]
+00:22:12.113533 http.c:1033             == Info: [HTTP/2] [1] [:authority: github.com]
+00:22:12.113533 http.c:1033             == Info: [HTTP/2] [1] [:path: /Renjqwerty/astral-age.git/info/refs?service=git-upload-pack]
+00:22:12.113533 http.c:1033             == Info: [HTTP/2] [1] [user-agent: git/2.56.0.windows.3]
+00:22:12.113533 http.c:1033             == Info: [HTTP/2] [1] [accept: */*]
+00:22:12.113533 http.c:1033             == Info: [HTTP/2] [1] [accept-encoding: deflate, gzip, br, zstd]
+00:22:12.113533 http.c:1033             == Info: [HTTP/2] [1] [pragma: no-cache]
+00:22:12.113533 http.c:1033             == Info: [HTTP/2] [1] [git-protocol: version=2]
+00:22:12.113533 http.c:1006             => Send SSL data, 0000000005 bytes (0x00000005)
+00:22:12.113533 http.c:1021             => Send SSL data: .....
+00:22:12.113533 http.c:1006             => Send SSL data, 0000000001 bytes (0x00000001)
+00:22:12.113533 http.c:1021             => Send SSL data: .
+00:22:12.113533 http.c:1033             == Info: Curl_xfer_send(len=225, eos=1) -> 0, 225
+00:22:12.113533 http.c:980              => Send header, 0000000225 bytes (0x000000e1)
+00:22:12.113533 http.c:992              => Send header: GET /Renjqwerty/astral-age.git/info/refs?service=git-upload-pack HTTP/2
+00:22:12.113533 http.c:992              => Send header: Host: github.com
+00:22:12.113533 http.c:992              => Send header: User-Agent: git/2.56.0.windows.3
+00:22:12.113533 http.c:992              => Send header: Accept: */*
+00:22:12.113533 http.c:992              => Send header: Accept-Encoding: deflate, gzip, br, zstd
+00:22:12.113533 http.c:992              => Send header: Pragma: no-cache
+00:22:12.113533 http.c:992              => Send header: Git-Protocol: version=2
+00:22:12.113533 http.c:992              => Send header:
+00:22:12.113533 http.c:1033             == Info: Request completely sent off
+00:22:12.113533 http.c:1006             => Send SSL data, 0000000005 bytes (0x00000005)
+00:22:12.113533 http.c:1021             => Send SSL data: ....+
+00:22:12.113533 http.c:1006             => Send SSL data, 0000000001 bytes (0x00000001)
+00:22:12.113533 http.c:1021             => Send SSL data: .
+00:22:12.158630 http.c:1006             <= Recv SSL data, 0000000005 bytes (0x00000005)
+00:22:12.158630 http.c:1021             <= Recv SSL data: ....J
+00:22:12.158630 http.c:1006             <= Recv SSL data, 0000000001 bytes (0x00000001)
+00:22:12.158630 http.c:1021             <= Recv SSL data: .
+00:22:12.158630 http.c:1033             == Info: TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):
+00:22:12.158630 http.c:1006             <= Recv SSL data, 0000000057 bytes (0x00000039)
+00:22:12.158630 http.c:1021             <= Recv SSL data: ...5... .............. C..Nx..$:......S....:...6......n..
+00:22:12.158630 http.c:1006             <= Recv SSL data, 0000000005 bytes (0x00000005)
+00:22:12.158630 http.c:1021             <= Recv SSL data: ....J
+00:22:12.158630 http.c:1006             <= Recv SSL data, 0000000001 bytes (0x00000001)
+00:22:12.158630 http.c:1021             <= Recv SSL data: .
+00:22:12.158630 http.c:1033             == Info: TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):
+00:22:12.158630 http.c:1006             <= Recv SSL data, 0000000057 bytes (0x00000039)
+00:22:12.158630 http.c:1021             <= Recv SSL data: ...5... `.w........... ....7z....`E$T[..X]...v.F...o<.Z..
+00:22:12.159614 http.c:1006             <= Recv SSL data, 0000000005 bytes (0x00000005)
+00:22:12.159614 http.c:1021             <= Recv SSL data: ....;
+00:22:12.159614 http.c:1006             <= Recv SSL data, 0000000001 bytes (0x00000001)
+00:22:12.159614 http.c:1021             <= Recv SSL data: .
+00:22:12.159614 http.c:1006             => Send SSL data, 0000000005 bytes (0x00000005)
+00:22:12.159614 http.c:1021             => Send SSL data: .....
+00:22:12.159614 http.c:1006             => Send SSL data, 0000000001 bytes (0x00000001)
+00:22:12.159614 http.c:1021             => Send SSL data: .
+00:22:12.393461 http.c:1006             <= Recv SSL data, 0000000005 bytes (0x00000005)
+00:22:12.393461 http.c:1021             <= Recv SSL data: ....i
+00:22:12.393461 http.c:1006             <= Recv SSL data, 0000000001 bytes (0x00000001)
+00:22:12.393461 http.c:1021             <= Recv SSL data: .
+00:22:12.393461 http.c:980              <= Recv header, 0000000013 bytes (0x0000000d)
+00:22:12.393461 http.c:992              <= Recv header: HTTP/2 200
+00:22:12.393461 http.c:980              <= Recv header, 0000000026 bytes (0x0000001a)
+00:22:12.393461 http.c:992              <= Recv header: server: GitHub-Babel/3.0
+00:22:12.393461 http.c:980              <= Recv header, 0000000059 bytes (0x0000003b)
+00:22:12.393461 http.c:992              <= Recv header: content-type: application/x-git-upload-pack-advertisement
+00:22:12.393461 http.c:980              <= Recv header, 0000000054 bytes (0x00000036)
+00:22:12.393461 http.c:992              <= Recv header: content-security-policy: default-src 'none'; sandbox
+00:22:12.393461 http.c:980              <= Recv header, 0000000040 bytes (0x00000028)
+00:22:12.393461 http.c:992              <= Recv header: expires: Fri, 01 Jan 1980 00:00:00 GMT
+00:22:12.393461 http.c:980              <= Recv header, 0000000018 bytes (0x00000012)
+00:22:12.393461 http.c:992              <= Recv header: pragma: no-cache
+00:22:12.393461 http.c:980              <= Recv header, 0000000053 bytes (0x00000035)
+00:22:12.393461 http.c:992              <= Recv header: cache-control: no-cache, max-age=0, must-revalidate
+00:22:12.393461 http.c:980              <= Recv header, 0000000023 bytes (0x00000017)
+00:22:12.393461 http.c:992              <= Recv header: vary: Accept-Encoding
+00:22:12.393461 http.c:980              <= Recv header, 0000000045 bytes (0x0000002d)
+00:22:12.393461 http.c:992              <= Recv header: strict-transport-security: max-age=31536000
+00:22:12.393461 http.c:980              <= Recv header, 0000000037 bytes (0x00000025)
+00:22:12.393461 http.c:992              <= Recv header: date: Thu, 10 Dec 2026 17:22:13 GMT
+00:22:12.393461 http.c:980              <= Recv header, 0000000023 bytes (0x00000017)
+00:22:12.393461 http.c:992              <= Recv header: x-frame-options: DENY
+00:22:12.393461 http.c:980              <= Recv header, 0000000056 bytes (0x00000038)
+00:22:12.393461 http.c:992              <= Recv header: x-github-request-id: 93F0:A399B:8D5411:D83689:6B1ADFC5
+00:22:12.393461 http.c:980              <= Recv header, 0000000037 bytes (0x00000025)
+00:22:12.393461 http.c:992              <= Recv header: x-github-edge-region: southeastasia
+00:22:12.393461 http.c:980              <= Recv header, 0000000002 bytes (0x00000002)
+00:22:12.393461 http.c:992              <= Recv header:
+00:22:12.393461 http.c:1006             <= Recv data, 0000000191 bytes (0x000000bf)
+00:22:12.393461 http.c:1021             <= Recv data: 001e# service=git-upload-pack.0000000eversion 2.0028agent=gi
+00:22:12.393461 http.c:1021             <= Recv data: t/github-7b7495163dd9-Linux.0013ls-refs=unborn.0027fetch=sha
+00:22:12.393461 http.c:1021             <= Recv data: llow wait-for-done filter.0012server-option.0017object-forma
+00:22:12.393461 http.c:1021             <= Recv data: t=sha1.0000
+00:22:12.393461 http.c:1033             == Info: sendrecv_dl: we are done
+00:22:12.393461 http.c:1006             <= Recv data, 0000000000 bytes (0x00000000)
+00:22:12.393461 http.c:1033             == Info: Connection #0 to host github.com:443 left intact
+00:22:12.394462 http.c:1033             == Info: Could not find host github.com in the .netrc file; using defaults
+00:22:12.394462 http.c:1033             == Info: Reusing existing https: connection with host github.com
+00:22:12.394462 http.c:1033             == Info: sending last upload chunk of 417 bytes
+00:22:12.394462 http.c:1033             == Info: [HTTP/2] [3] OPENED stream for https://github.com/Renjqwerty/astral-age.git/git-upload-pack
+00:22:12.394462 http.c:1033             == Info: [HTTP/2] [3] [:method: POST]
+00:22:12.394462 http.c:1033             == Info: [HTTP/2] [3] [:scheme: https]
+00:22:12.394462 http.c:1033             == Info: [HTTP/2] [3] [:authority: github.com]
+00:22:12.394462 http.c:1033             == Info: [HTTP/2] [3] [:path: /Renjqwerty/astral-age.git/git-upload-pack]
+00:22:12.394462 http.c:1033             == Info: [HTTP/2] [3] [user-agent: git/2.56.0.windows.3]
+00:22:12.394462 http.c:1033             == Info: [HTTP/2] [3] [accept-encoding: deflate, gzip, br, zstd]
+00:22:12.394462 http.c:1033             == Info: [HTTP/2] [3] [content-type: application/x-git-upload-pack-request]
+00:22:12.394462 http.c:1033             == Info: [HTTP/2] [3] [accept: application/x-git-upload-pack-result]
+00:22:12.394462 http.c:1033             == Info: [HTTP/2] [3] [git-protocol: version=2]
+00:22:12.394462 http.c:1033             == Info: [HTTP/2] [3] [content-length: 120]
+00:22:12.394462 http.c:1006             => Send SSL data, 0000000005 bytes (0x00000005)
+00:22:12.394462 http.c:1021             => Send SSL data: .....
+00:22:12.394462 http.c:1006             => Send SSL data, 0000000001 bytes (0x00000001)
+00:22:12.394462 http.c:1021             => Send SSL data: .
+00:22:12.394462 http.c:1033             == Info: Curl_xfer_send(len=417, eos=1) -> 0, 417
+00:22:12.394462 http.c:980              => Send header, 0000000297 bytes (0x00000129)
+00:22:12.394462 http.c:992              => Send header: POST /Renjqwerty/astral-age.git/git-upload-pack HTTP/2
+00:22:12.394462 http.c:992              => Send header: Host: github.com
+00:22:12.394462 http.c:992              => Send header: User-Agent: git/2.56.0.windows.3
+00:22:12.394462 http.c:992              => Send header: Accept-Encoding: deflate, gzip, br, zstd
+00:22:12.394462 http.c:992              => Send header: Content-Type: application/x-git-upload-pack-request
+00:22:12.394462 http.c:992              => Send header: Accept: application/x-git-upload-pack-result
+00:22:12.394462 http.c:992              => Send header: Git-Protocol: version=2
+00:22:12.394462 http.c:992              => Send header: Content-Length: 120
+00:22:12.394462 http.c:992              => Send header:
+00:22:12.394462 http.c:1006             => Send data, 0000000120 bytes (0x00000078)
+00:22:12.394462 http.c:1021             => Send data: 0014command=ls-refs.0026agent=git/2.56.0.windows.3-Windows00
+00:22:12.394462 http.c:1021             => Send data: 16object-format=sha100010009peel.000csymrefs.000bunborn.0000
+00:22:12.394462 http.c:1033             == Info: upload completely sent off: 120 bytes
+00:22:12.394462 http.c:1006             => Send SSL data, 0000000005 bytes (0x00000005)
+00:22:12.394462 http.c:1021             => Send SSL data: ....+
+00:22:12.394462 http.c:1006             => Send SSL data, 0000000001 bytes (0x00000001)
+00:22:12.394462 http.c:1021             => Send SSL data: .
+00:22:12.441013 http.c:1006             <= Recv SSL data, 0000000005 bytes (0x00000005)
+00:22:12.441013 http.c:1021             <= Recv SSL data: ....+
+00:22:12.441013 http.c:1006             <= Recv SSL data, 0000000001 bytes (0x00000001)
+00:22:12.441013 http.c:1021             <= Recv SSL data: .
+00:22:12.659441 http.c:1006             <= Recv SSL data, 0000000005 bytes (0x00000005)
+00:22:12.659441 http.c:1021             <= Recv SSL data: .....
+00:22:12.659441 http.c:1006             <= Recv SSL data, 0000000001 bytes (0x00000001)
+00:22:12.659441 http.c:1021             <= Recv SSL data: .
+00:22:12.659441 http.c:980              <= Recv header, 0000000013 bytes (0x0000000d)
+00:22:12.659441 http.c:992              <= Recv header: HTTP/2 200
+00:22:12.659441 http.c:980              <= Recv header, 0000000026 bytes (0x0000001a)
+00:22:12.659441 http.c:992              <= Recv header: server: GitHub-Babel/3.0
+00:22:12.659441 http.c:980              <= Recv header, 0000000052 bytes (0x00000034)
+00:22:12.659441 http.c:992              <= Recv header: content-type: application/x-git-upload-pack-result
+00:22:12.659441 http.c:980              <= Recv header, 0000000054 bytes (0x00000036)
+00:22:12.659441 http.c:992              <= Recv header: content-security-policy: default-src 'none'; sandbox
+00:22:12.659441 http.c:980              <= Recv header, 0000000040 bytes (0x00000028)
+00:22:12.659441 http.c:992              <= Recv header: expires: Fri, 01 Jan 1980 00:00:00 GMT
+00:22:12.659441 http.c:980              <= Recv header, 0000000018 bytes (0x00000012)
+00:22:12.659441 http.c:992              <= Recv header: pragma: no-cache
+00:22:12.659441 http.c:980              <= Recv header, 0000000053 bytes (0x00000035)
+00:22:12.659441 http.c:992              <= Recv header: cache-control: no-cache, max-age=0, must-revalidate
+00:22:12.659441 http.c:980              <= Recv header, 0000000023 bytes (0x00000017)
+00:22:12.659441 http.c:992              <= Recv header: vary: Accept-Encoding
+00:22:12.659441 http.c:980              <= Recv header, 0000000045 bytes (0x0000002d)
+00:22:12.659441 http.c:992              <= Recv header: strict-transport-security: max-age=31536000
+00:22:12.659441 http.c:980              <= Recv header, 0000000037 bytes (0x00000025)
+00:22:12.659441 http.c:992              <= Recv header: date: Thu, 10 Dec 2026 17:22:13 GMT
+00:22:12.659441 http.c:980              <= Recv header, 0000000023 bytes (0x00000017)
+00:22:12.659441 http.c:992              <= Recv header: x-frame-options: DENY
+00:22:12.659441 http.c:980              <= Recv header, 0000000056 bytes (0x00000038)
+00:22:12.659441 http.c:992              <= Recv header: x-github-request-id: 93F0:A399B:8D5490:D83752:6B1ADFC5
+00:22:12.659441 http.c:980              <= Recv header, 0000000037 bytes (0x00000025)
+00:22:12.659441 http.c:992              <= Recv header: x-github-edge-region: southeastasia
+00:22:12.659441 http.c:980              <= Recv header, 0000000002 bytes (0x00000002)
+00:22:12.659441 http.c:992              <= Recv header:
+00:22:12.659441 http.c:1006             <= Recv data, 0000000050 bytes (0x00000032)
+00:22:12.659441 http.c:1021             <= Recv data: 002eunborn HEAD symref-target:refs/heads/main.0000
+00:22:12.659441 http.c:1033             == Info: sendrecv_dl: we are done
+00:22:12.659441 http.c:1006             <= Recv data, 0000000000 bytes (0x00000000)
+00:22:12.659441 http.c:1033             == Info: Connection #0 to host github.com:443 left intact
